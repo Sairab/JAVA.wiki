@@ -31,7 +31,7 @@ Non-access modifiers do not change the accessibility of variables and methods, b
 
 # The **static **modifier for creating class methods and variables.
 #  The **final** modifier for finalizing the implementations of classes, methods, and variables.
- # When an instance variable is declared as **transient**, then its value doesn't persist when an object is serialized.
+# When an instance variable is declared as **transient**, then its value doesn't persist when an object is serialized.
 # When a method is **synchronized** it can be accessed by only one thread at a time. We will discuss it in detail in Thread.
 
 # **Volatile modifier **tells the compiler that the volatile variable can be changed unexpectedly by other parts of your program. Volatile variables are used in case of multithreading program.
