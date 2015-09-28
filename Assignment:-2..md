@@ -1,6 +1,6 @@
 #
 ***
-What are Modifiers in Java?
+## ## What are Modifiers in Java?
 
 Modifiers are keywords that you add to these definations to change their meanings . The java language has a wide variety of modifiers, A variable or method declared without any access control modifier is available to any other class in the same package.
 TWO are the following:
@@ -20,7 +20,7 @@ Java provides a number of access modifiers to set access levels for classes, var
 
 
 
-## Access Modifiers 
+## Non_ Access Modifiers 
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
 
     Final
